@@ -1,0 +1,8 @@
+{
+  "name": "Pendale Pharmacy",
+  "description": "Modern, clean, and trustworthy community pharmacy in Brampton, Ontario offering free local prescription delivery, waived co-payments for seniors, and personalized care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
